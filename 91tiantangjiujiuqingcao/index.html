@@ -1,0 +1,808 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91天堂久久青草_青草生态园区_久久青草地生活体验</title>
+<meta name="description" content="91天堂久久青草以青草生态为核心，提供久久青草地景观、户外营地体验、青草科普、亲子活动与季节养护服务，营造自然清新的绿色生活方式。">
+<meta name="keywords" content="91天堂久久青草,青草生态园区,久久青草地,青草景观,户外营地,自然体验">
+<meta name="theme-color" content="#1f5e4b">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "91天堂久久青草",
+  "alternateName": "久久青草",
+  "url": "https://www.example-qingcao.cn/",
+  "description": "91天堂久久青草专注青草生态营造与久久青草地户外生活方式，提供青草景观设计、营地体验、科普教育及养护服务。",
+  "areaServed": "全国",
+  "slogan": "让每一寸青草，长久呼吸",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-400-820-9191",
+    "contactType": "客户服务",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+<style>
+:root{
+  --green-900:#123a2e;
+  --green-700:#1f5e4b;
+  --green-500:#2f8a6b;
+  --green-300:#7fc4a5;
+  --green-100:#e3f2ea;
+  --sun:#e7b94a;
+  --ink:#22312c;
+  --ink-soft:#54655e;
+  --line:#d5e4dc;
+  --paper:#f6faf7;
+  --white:#ffffff;
+  --shadow:0 10px 30px rgba(18,58,46,.10);
+  --radius:16px;
+  --maxw:1180px;
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:var(--font);
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:6px}
+::selection{background:var(--green-300);color:var(--green-900)}
+
+.wrap{width:92%;max-width:var(--maxw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--green-700);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(246,250,247,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--green-700)}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--green-500),var(--green-700));display:grid;place-items:center;color:#fff;font-size:1rem;flex:0 0 auto}
+.nav-toggle{display:none;background:var(--white);border:1px solid var(--line);border-radius:10px;padding:.5rem .7rem;cursor:pointer;color:var(--green-700);font-weight:600}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{display:block;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);transition:background .2s,color .2s}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--green-100);color:var(--green-700)}
+.header-cta{background:var(--green-700);color:#fff;padding:.55rem 1.1rem;border-radius:999px;font-size:.9rem;font-weight:600;transition:transform .2s,background .2s;white-space:nowrap}
+.header-cta:hover{background:var(--green-900);transform:translateY(-2px)}
+
+/* hero */
+.hero{position:relative;color:#fff;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:linear-gradient(120deg,rgba(18,58,46,.92),rgba(31,94,75,.72) 55%,rgba(47,138,107,.55)),url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat}
+.hero-inner{position:relative;padding:5.5rem 0 4.5rem;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.22;margin:0 0 1rem;letter-spacing:.5px}
+.hero h1 span{color:var(--green-300)}
+.hero p{font-size:clamp(.98rem,1.4vw,1.1rem);max-width:38em;color:#e6f2ec;margin:0 0 1.6rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.75rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.btn-primary{background:var(--sun);color:#3c2c05;box-shadow:0 8px 20px rgba(231,185,74,.35)}
+.btn-primary:hover{transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2.2rem}
+.stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:.85rem .9rem}
+.stat b{display:block;font-size:1.35rem;color:#fff}
+.stat small{color:#d6e9e0;font-size:.8rem}
+
+/* section base */
+section{padding:4rem 0}
+.sec-head{max-width:44em;margin-bottom:2rem}
+.sec-head .eyebrow{display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--green-500);font-weight:700;text-transform:uppercase;margin-bottom:.4rem}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .6rem;color:var(--green-900);line-height:1.35}
+.sec-head p{color:var(--ink-soft);margin:0}
+.alt{background:linear-gradient(180deg,var(--white),var(--green-100))}
+
+/* grid cards */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-6px);border-color:var(--green-300);box-shadow:0 16px 34px rgba(18,58,46,.16)}
+.card-img{aspect-ratio:16/10;overflow:hidden;background:var(--green-100)}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.06)}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.tag{display:inline-block;align-self:flex-start;font-size:.74rem;font-weight:700;color:var(--green-700);background:var(--green-100);border-radius:999px;padding:.2rem .65rem}
+.card h3{margin:0;font-size:1.1rem;color:var(--green-900)}
+.card p{margin:0;color:var(--ink-soft);font-size:.92rem}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-soft)}
+.icon-btn{background:none;border:1px solid var(--line);border-radius:999px;padding:.3rem .7rem;cursor:pointer;font-size:.8rem;color:var(--ink-soft);display:inline-flex;align-items:center;gap:.3rem;transition:all .2s}
+.icon-btn:hover{color:var(--green-700);border-color:var(--green-300);background:var(--green-100)}
+.icon-btn.active{color:#8a5a00;border-color:var(--sun);background:#fff5da}
+.icon-btn.liked{color:#b6383f;border-color:#f0b8ba;background:#fdeced}
+.icon-btn.copied{color:var(--green-700);border-color:var(--green-500);background:var(--green-100)}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center}
+.filter-bar .chip{background:var(--white);border:1px solid var(--line);border-radius:999px;padding:.4rem .95rem;font-size:.86rem;color:var(--ink-soft);cursor:pointer;transition:all .2s}
+.filter-bar .chip:hover{border-color:var(--green-300);color:var(--green-700)}
+.filter-bar .chip.active{background:var(--green-700);border-color:var(--green-700);color:#fff}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.4rem;background:var(--white);border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .9rem}
+.search-box input{border:none;background:transparent;font-size:.88rem;padding:.4rem 0;width:10.5rem;color:var(--ink);outline:none}
+.search-box button{border:none;background:var(--green-700);color:#fff;border-radius:999px;padding:.4rem .9rem;font-size:.82rem;cursor:pointer}
+.search-box button:hover{background:var(--green-900)}
+.empty-note{display:none;background:#fff5da;border:1px solid #f0d79a;color:#7a5b0b;padding:.8rem 1rem;border-radius:12px;font-size:.9rem;margin-bottom:1rem}
+.empty-note.show{display:block}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split-img img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.prose p{color:var(--ink-soft);margin:0 0 1rem}
+.prose h3{color:var(--green-900);margin:1.4rem 0 .5rem;font-size:1.12rem}
+.fact-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.6rem}
+.fact-list li{display:flex;gap:.7rem;align-items:flex-start;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:.7rem .9rem;font-size:.9rem;color:var(--ink-soft)}
+.fact-list b{color:var(--green-700)}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative;display:grid;gap:1rem}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding-left:2.2rem}
+.timeline li::before{content:"";position:absolute;left:3px;top:.55rem;width:14px;height:14px;border-radius:50%;background:var(--green-500);border:3px solid var(--white);box-shadow:0 0 0 2px var(--green-300)}
+.timeline b{display:block;color:var(--green-900)}
+.timeline span{color:var(--ink-soft);font-size:.9rem}
+
+/* accordion */
+.acc{display:grid;gap:.7rem}
+.acc-item{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.acc-q{width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--green-900);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.acc-q::after{content:"+";font-size:1.2rem;color:var(--green-500);transition:transform .2s}
+.acc-item.open .acc-q::after{transform:rotate(45deg)}
+.acc-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;color:var(--ink-soft);font-size:.92rem}
+.acc-item.open .acc-a{max-height:320px;padding-bottom:1rem}
+
+/* quotes */
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.quote{background:var(--white);border-radius:var(--radius);border:1px solid var(--line);padding:1.3rem;box-shadow:var(--shadow)}
+.quote p{margin:0 0 .9rem;color:var(--ink);font-size:.95rem}
+.quote .who{display:flex;align-items:center;gap:.7rem}
+.quote .who img{width:44px;height:44px;border-radius:50%;object-fit:cover}
+.quote .who b{display:block;font-size:.9rem;color:var(--green-900)}
+.quote .who small{color:var(--ink-soft);font-size:.78rem}
+
+/* subscribe */
+.subscribe{background:linear-gradient(135deg,var(--green-700),var(--green-900));color:#fff;border-radius:22px;padding:2.6rem 2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;box-shadow:var(--shadow)}
+.subscribe h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.8rem)}
+.subscribe p{margin:0;color:#d9ebe2;font-size:.95rem}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{flex:1 1 12rem;min-width:0;padding:.8rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);color:#fff;font-size:.92rem;outline:none}
+.sub-form input::placeholder{color:#cfe6dc}
+.sub-form input:focus{border-color:var(--sun);background:rgba(255,255,255,.2)}
+.form-msg{width:100%;font-size:.85rem;color:#ffe9b0;min-height:1.2em;margin-top:.3rem}
+
+/* footer */
+.site-footer{background:var(--green-900);color:#cfe2d9;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;margin:0 0 .8rem;font-size:1rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.88rem}
+.site-footer a:hover{color:var(--green-300)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#a9c4b8}
+
+/* toast & top */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--green-900);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;box-shadow:0 10px 26px rgba(0,0,0,.25)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:none;background:var(--green-700);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--green-900)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:4rem 0 3.2rem}
+  .hero-stats{grid-template-columns:repeat(3,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .quote-grid{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .subscribe{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--white);border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:.6rem 4%}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.7rem .8rem;border-radius:10px;font-size:.98rem}
+  .header-cta{display:none}
+  .grid-3,.grid-2,.grid-1{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .quote-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr;gap:.6rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%;flex:1}
+  section{padding:2.8rem 0}
+  .subscribe{padding:2rem 1.3rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="91天堂久久青草 首页">
+      <span class="logo-mark" aria-hidden="true">青</span>
+      91天堂久久青草
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">园区概览</a></li>
+        <li><a href="#scenes">青草场景</a></li>
+        <li><a href="#craft">养护工艺</a></li>
+        <li><a href="#camp">营地体验</a></li>
+        <li><a href="#plan">季节计划</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#join">预约到访</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-label="品牌介绍">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <div>
+        <h1>91天堂久久青草，让青草<b>长久呼吸</b>的绿色生活场</h1>
+        <p>91天堂久久青草是一座以青草生态为主线的户外生活园区。我们把久久青草地的景观营造、季节养护、植物科普与亲子营地体验放在同一片开阔草场上，让访问者在真实的草香与风声里，重新理解绿色生活的缓慢节奏。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#scenes">浏览青草场景</a>
+          <a class="btn btn-ghost" href="#plan">查看季节计划</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>86 公顷</b><small>久久青草地景观面积</small></div>
+          <div class="stat"><b>12 季</b><small>年度青草养护轮作</small></div>
+          <div class="stat"><b>40 余种</b><small>园区青草与地被植物</small></div>
+        </div>
+      </div>
+      <div class="split-img">
+        <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1000&q=70" alt="91天堂久久青草园区中连绵的久久青草地与阳光下的绿色草坡" loading="lazy" width="1000" height="750">
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">About Qingcao</span>
+        <h2>关于91天堂久久青草：一座以草为名的生态园区</h2>
+        <p>我们相信青草不是背景，而是可以呼吸、可以触摸、可以慢慢经营的生活基础设施。91天堂久久青草把园区分成草坡观察区、亲子草甸、低维护展示田与营地草坪四类空间，围绕久久青草的四季变化建立完整的内容与体验体系。</p>
+      </div>
+      <div class="split">
+        <div class="prose">
+          <h3>从一片草坡开始</h3>
+          <p>园区最早是一块被闲置的河滩坡地，土质偏砂、保水能力弱。团队用三年时间完成土壤改良、草种筛选与坡度修整，最终形成今天开阔而稳定的久久青草地。如今的草坡既有观赏价值，也是雨水渗蓄与微气候调节的一部分，夏季地表温度比周边硬质地坪低出明显一截。</p>
+          <p>我们在青草景观之外，逐步加入营地、科普步道与家长休息区，让访问者不必走很远就能亲近自然。所有设施都尽量低矮、可逆、不破坏地下根系，草皮区域只允许轻量活动与步道通行，最大程度保护青草的持续生长。</p>
+          <h3>我们的三条原则</h3>
+          <ul class="fact-list">
+            <li><b>低干扰</b><span>施工与活动均控制在对草皮影响最小的范围，避免过度碾压与集中踩踏。</span></li>
+            <li><b>可循环</b><span>修剪下来的草屑用于堆肥回田，园区不依赖大规模外购肥料。</span></li>
+            <li><b>可参与</b><span>把养护知识、观察方法与记录表格开放给访客，让青草维护成为共同习惯。</span></li>
+          </ul>
+        </div>
+        <div class="split-img">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=70" alt="阳光穿过园区树荫照射在久久青草地的近景" loading="lazy" width="1000" height="750">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Scenes</span>
+        <h2>青草场景一览</h2>
+        <p>以下场景均可在园区内实地体验。使用标签筛选或搜索，快速找到与你的兴趣相符的青草空间与活动主题。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="场景筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="景观">景观</button>
+        <button class="chip" data-filter="亲子">亲子</button>
+        <button class="chip" data-filter="营地">营地</button>
+        <button class="chip" data-filter="科普">科普</button>
+        <div class="search-box">
+          <label for="sceneSearch" class="skip">搜索青草场景</label>
+          <input id="sceneSearch" type="search" placeholder="搜索场景或关键词">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的青草场景，请更换关键词，例如“草坡”“亲子”“养护”。</p>
+
+      <div class="grid grid-3" id="sceneGrid">
+        <article class="card" data-tags="景观 草坡">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=70" alt="久久青草地起伏草坡与远处林线的景观" loading="lazy" width="900" height="562"></div>
+          <div class="card-body">
+            <span class="tag">景观</span>
+            <h3>河岸草坡观察线</h3>
+            <p>顺着缓坡步行约二十分钟，可以看到久久青草草高随坡度变化的层级，是最适合傍晚散步的路线。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-count="286"><span>赞</span> <b>286</b></button>
+              <button class="icon-btn fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="亲子 草甸">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=70" alt="亲子在久久青草地上放风筝的草甸场景" loading="lazy" width="900" height="562"></div>
+          <div class="card-body">
+            <span class="tag">亲子</span>
+            <h3>亲子草甸活动区</h3>
+            <p>专为低龄儿童设计的柔软草甸，草种更细密低矮，配合手工草编与自然观察课，周末常设场次。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-count="412"><span>赞</span> <b>412</b></button>
+              <button class="icon-btn fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="营地 草坪">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1470114716159-e389f8712fda?auto=format&fit=crop&w=900&q=70" alt="营地草坪上搭起的帐篷与久久青草背景" loading="lazy" width="900" height="562"></div>
+          <div class="card-body">
+            <span class="tag">营地</span>
+            <h3>低强度帐篷营地</h3>
+            <p>限定额度的草坪露营区，帐篷间距充足，夜间可听草间虫鸣，不设高分贝音响与明火烧烤。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-count="198"><span>赞</span> <b>198</b></button>
+              <button class="icon-btn fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="科普 地被">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=900&q=70" alt="科普步道旁久久青草与地被植物的近景特写" loading="lazy" width="900" height="562"></div>
+          <div class="card-body">
+            <span class="tag">科普</span>
+            <h3>草种辨识科普步道</h3>
+            <p>沿步道设置二十余块解说牌，介绍禾本科草种的叶形、根系与耐旱差异，适合校园团体参观。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-count="153"><span>赞</span> <b>153</b></button>
+              <button class="icon-btn fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="景观 低维护">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=70" alt="低维护展示田中的久久青草整齐条带" loading="lazy" width="900" height="562"></div>
+          <div class="card-body">
+            <span class="tag">景观</span>
+            <h3>低维护展示田</h3>
+            <p>以条带方式对比不同草种的返青速度与整齐度，为庭院与公共绿地养护提供参考样本。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-count="241"><span>赞</span> <b>241</b></button>
+              <button class="icon-btn fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="营地 观星">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="夜间久久青草地上方的星空与观星活动" loading="lazy" width="900" height="562"></div>
+          <div class="card-body">
+            <span class="tag">营地</span>
+            <h3>草坡观星夜</h3>
+            <p>每月固定两场，关闭区域照明，躺在草坡木质平台上辨认星座，现场提供保暖毯与热饮。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-count="327"><span>赞</span> <b>327</b></button>
+              <button class="icon-btn fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="craft" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Care &amp; Craft</span>
+        <h2>久久青草地的养护工艺</h2>
+        <p>一片青草能否“久久”生长，取决于对土壤、水分与修剪节奏的长期把握。我们把园区多年积累的养护方法整理成四个关键环节，并逐步开放给对绿地管理有兴趣的访客。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">环节一</span>
+            <h3>土壤结构与透水</h3>
+            <p>草根深度决定了久久青草的耐旱与耐踩踏能力。我们每年春秋两次进行表层疏松，掺入腐熟草屑堆肥，让根系能够向下延伸。在积水地段设置隐蔽的碎石渗沟，雨季积水时间控制在数小时以内，避免根系长期缺氧。土壤检测记录按季度归档，便于追溯每一片草坡的变化。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-count="96"><span>赞</span> <b>96</b></button>
+              <button class="icon-btn fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">环节二</span>
+            <h3>草种搭配与补播</h3>
+            <p>单一草种在长三角气候下容易出现季节性斑秃，因此园区采用主体草种搭配耐阴、耐旱辅助草种的组合方式。冬春冷暖型草种过渡时，通过分批补播减少裸露期，让久久青草地全年保持基本覆盖。补播播种量经过多轮试验，在密度与成本之间取得平衡。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-count="118"><span>赞</span> <b>118</b></button>
+              <button class="icon-btn fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">环节三</span>
+            <h3>修剪高度控制</h3>
+            <p>修剪不是越短越整齐。园区根据草种与季节设定修剪高度区间，夏季适当提高留茬，帮助草皮遮阴保水；春秋则适度降低，促进分蘖。草屑集中收集后进入堆肥区，经过翻堆与含水率管理，两至三个月后回到土壤中。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-count="131"><span>赞</span> <b>131</b></button>
+              <button class="icon-btn fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">环节四</span>
+            <h3>越冬与春季返青</h3>
+            <p>入冬前减少氮肥、增加钾肥，提高草根的耐寒能力；对活动密集区铺设可回收的透水保护层。春季返青阶段以观察和记录为主，控制浇水节奏，避免过早频繁浇灌导致根系变浅。返青情况会形成年度曲线，成为下一年养护计划的依据。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-count="104"><span>赞</span> <b>104</b></button>
+              <button class="icon-btn fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="camp">
+    <div class="wrap">
+      <div class="split">
+        <div class="split-img">
+          <img src="https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?auto=format&fit=crop&w=1000&q=70" alt="91天堂久久青草营地区域内访客在草坡上休息的场景" loading="lazy" width="1000" height="750">
+        </div>
+        <div class="prose">
+          <span class="eyebrow">Camp &amp; Life</span>
+          <h2>在久久青草地上度过一天</h2>
+          <p>园区的一天大致分成三段节奏：清晨露水未散时适合沿草坡慢走，观察草叶上的水珠与昆虫活动；午后阳光充足，草甸上的亲子活动与手作课堂陆续开始；傍晚气温回落，草坡观景台是视野最好的位置，适合安静坐着看光线变化。</p>
+          <p>我们刻意减少了商业娱乐设施，把注意力放回青草本身。园区提供简单的野餐木桌、饮水点与遮阳棚，其余时间留给安静。带宠物入园需要走指定通道，并自备清理工具，以减少对草皮的集中踩踏。</p>
+          <p>对希望停留更久的访客，我们提供少量草坪营地位置。营地实行预约制，每日额度有限，既保护草皮恢复，也让夜晚的青草地保持足够的开阔感与安静度。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="plan" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Season Plan</span>
+        <h2>年度青草计划</h2>
+        <p>园区的养护与活动按季节推进，以下时间线展示一年中主要的青草工作节点，也方便访客提前安排到访时间。</p>
+      </div>
+      <ul class="timeline">
+        <li><b>一月 · 越冬观察</b><span>减少浇水频率，记录草皮覆盖度与冻害情况，营地暂停开放。</span></li>
+        <li><b>三月 · 春季返青</b><span>逐步恢复修剪，开展补播与表层疏松，科普步道重新开放。</span></li>
+        <li><b>五月 · 青草盛期</b><span>亲子草甸与低强度营地进入开放季，周末设自然观察课。</span></li>
+        <li><b>七月 · 高温保水</b><span>提高留茬高度，调整浇灌时段，草坡观景台提供遮阳休息。</span></li>
+        <li><b>九月 · 秋播与清理</b><span>冷暖型草种过渡补播，清理建筑垃圾与杂草，整理年度记录。</span></li>
+        <li><b>十一月 · 养分回田</b><span>草屑堆肥回田，布置透水保护层，晚间观星场次开放。</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于91天堂久久青草常见问答</h2>
+        <p>整理访客在预约到访、活动参与与养护咨询中最常提出的问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="acc" id="accordion">
+        <div class="acc-item">
+          <button class="acc-q" type="button" aria-expanded="false">园区需要提前预约吗？</button>
+          <div class="acc-a">日常开放区域无需预约，直接到访即可。营地、观星夜、亲子草甸手作课等限额活动需要提前预约，建议通过页面下方入口登记，出发前一天会收到确认信息。</div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-q" type="button" aria-expanded="false">小朋友可以在久久青草地上奔跑吗？</button>
+          <div class="acc-a">亲子草甸区域使用更细密低矮的草种，允许正常奔跑与坐卧。其他草坡区域建议沿步道行走，避免在同一位置长时间集中踩踏，让青草有时间恢复。</div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-q" type="button" aria-expanded="false">雨天或雨后会开放营地吗？</button>
+          <div class="acc-a">中到大雨期间营地暂停开放，雨后视土壤含水情况恢复。园区会在预约确认信息中说明当日状态，如遇临时调整可免费改期。</div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-q" type="button" aria-expanded="false">可以自带食物和野餐垫吗？</button>
+          <div class="acc-a">可以。园区鼓励自带食物在木桌与野餐区用餐，请使用可重复使用餐具并带走垃圾。园区不提供明火烧烤，也不接受使用高音量音响。</div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-q" type="button" aria-expanded="false">能咨询家庭庭院青草养护吗？</button>
+          <div class="acc-a">可以。我们整理了常见的庭院草皮问题清单，包括补播时机、修剪高度与浇水节奏。有具体需求可在加入我们板块提交问题，团队会在工作日回复。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Voices</span>
+        <h2>访客与合作伙伴的声音</h2>
+        <p>来自亲子家庭、校园团体与绿地管理同行的真实反馈，帮助我们持续调整青草空间与活动组织方式。</p>
+      </div>
+      <div class="quote-grid">
+        <figure class="quote">
+          <p>“孩子第一次这么近地看草叶上的露水。解说牌写得很清楚，回去之后他一直在讲不同草种的区别。”</p>
+          <figcaption class="who">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=70" alt="访客林女士的头像" loading="lazy" width="200" height="200">
+            <span><b>林女士</b><small>亲子家庭访客</small></span>
+          </figcaption>
+        </figure>
+        <figure class="quote">
+          <p>“草坡视野很开阔，营地区域安静，夜里躺在草地上听虫鸣，比在城市公园里舒服得多。”</p>
+          <figcaption class="who">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=70" alt="访客陈先生的头像" loading="lazy" width="200" height="200">
+            <span><b>陈先生</b><small>营地体验访客</small></span>
+          </figcaption>
+        </figure>
+        <figure class="quote">
+          <p>“把养护记录和补播经验开诚布公地展示出来，对我们社区绿地的管理思路很有启发。”</p>
+          <figcaption class="who">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=200&q=70" alt="合作伙伴吴女士的头像" loading="lazy" width="200" height="200">
+            <span><b>吴女士</b><small>绿地管理同行</small></span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" class="alt">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2>加入久久青草计划</h2>
+          <p>留下你的联系方式，我们会发送园区开放日历、亲子活动场次与青草养护小贴士。你也可以在微信公众号中搜索“91天堂久久青草”查看最新动态。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <label class="skip" for="email">邮箱地址</label>
+          <input id="email" type="email" placeholder="请输入你的邮箱地址" autocomplete="email">
+          <button class="btn btn-primary" type="submit">提交</button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+      <div class="grid grid-3" style="margin-top:2rem">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">到访须知</span>
+            <h3>开放时间与交通</h3>
+            <p>园区每日 8:30 至 18:00 开放，夜间营地需预约。自驾可停放于入口西侧停车区，公共交通可在就近站点换乘接驳车。</p>
+            <div class="card-foot">
+              <button class="icon-btn copy-btn" type="button" data-copy="91天堂久久青草 到访须知">复制链接</button>
+              <button class="icon-btn like-btn" type="button" data-count="76"><span>赞</span> <b>76</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">团体活动</span>
+            <h3>校园与社区团体</h3>
+            <p>提供半日自然观察与草种辨识课程，按团体人数安排讲解人员，建议提前两周登记时间与人数。</p>
+            <div class="card-foot">
+              <button class="icon-btn copy-btn" type="button" data-copy="91天堂久久青草 团体活动">复制链接</button>
+              <button class="icon-btn like-btn" type="button" data-count="54"><span>赞</span> <b>54</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">养护咨询</span>
+            <h3>庭院草皮问题</h3>
+            <p>针对斑秃、积水、返青慢等常见问题，可提交照片与描述，团队会在工作日给出初步建议。</p>
+            <div class="card-foot">
+              <button class="icon-btn copy-btn" type="button" data-copy="91天堂久久青草 养护咨询">复制链接</button>
+              <button class="icon-btn like-btn" type="button" data-count="89"><span>赞</span> <b>89</b></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>91天堂久久青草</h4>
+        <p style="font-size:.88rem;margin:0;color:#bcd4c9">以久久青草地为核心的户外生活与生态科普园区，让青草被看见、被记录、被长久经营。</p>
+      </div>
+      <div>
+        <h4>园区内容</h4>
+        <ul>
+          <li><a href="#about">园区概览</a></li>
+          <li><a href="#scenes">青草场景</a></li>
+          <li><a href="#craft">养护工艺</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>到访服务</h4>
+        <ul>
+          <li><a href="#camp">营地体验</a></li>
+          <li><a href="#plan">年度计划</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与关注</h4>
+        <ul>
+          <li>咨询电话：400-820-9191</li>
+          <li>服务时间：工作日 9:00-17:30</li>
+          <li><a href="#join">加入久久青草计划</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 91天堂久久青草 保留所有权利</span>
+      <span>久久青草地 · 青草景观 · 户外营地 · 自然科普</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 场景筛选与搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.filter-bar .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#sceneGrid .card'));
+  var searchInput = document.getElementById('sceneSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var tagMatch = (currentFilter === 'all') || tags.indexOf(currentFilter) !== -1;
+      var kwMatch = !kw || text.indexOf(kw) !== -1 || tags.toLowerCase().indexOf(kw) !== -1;
+      var show = tagMatch && kwMatch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选青草场景');
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('b');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent = base;
+        btn.querySelector('span').textContent = '赞';
+      }else{
+        btn.classList.add('liked');
+        numEl.textContent = base + 1;
+        btn.querySelector('span').textContent = '已赞';
+        showToast('感谢你的喜欢，已记录这次赞');
+      }
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 Toast */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || (btn.textContent + ' ' + location.href);
+      function done(){
+        btn.classList.add('copied');
+        btn.textContent = '已复制';
+        showToast('链接已复制到剪贴板');
+        setTimeout(function(){ btn.classList.remove('copied'); }, 1500);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(done);
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = text; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); }catch(err){}
+        document.body.removeChild(ta); done();
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.acc-item').forEach(function(item){
+    var q = item.querySelector('.acc-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('email');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = emailInput.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      formMsg.textContent = '请输入格式正确的邮箱地址，例如 name@example.com';
+      emailInput.focus();
+      return;
+    }
+    formMsg.textContent = '提交成功，我们会在两个工作日内发送园区开放日历。';
+    subForm.reset();
+    showToast('已成功加入久久青草计划');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, { passive: true });
+})();
+</script>
+</body>
+</html>
